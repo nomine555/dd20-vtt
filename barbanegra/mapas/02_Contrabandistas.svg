@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1728"
+   height="1224"
+   viewBox="0 0 24 17"
+   version="1.1"
+   id="svg14"
+   sodipodi:docname="02_Contrabandistas.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     inkscape:current-layer="enemigos"
+     showgrid="true"
+     inkscape:snap-grids="true"
+     inkscape:snap-global="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-midpoints="true"
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.47"
+     inkscape:cx="863.82979"
+     inkscape:cy="790.42553"
+     inkscape:window-width="1920"
+     inkscape:window-height="1129"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1">
+    <inkscape:grid
+       type="xygrid"
+       id="rejilla"
+       units="px"
+       spacingx="1"
+       spacingy="1"
+       originx="0"
+       originy="0"
+       color="#ffffff"
+       opacity="0.05"
+       empopacity="0.08" />
+  </sodipodi:namedview>
+  <defs
+     id="defs8">
+    <g
+       id="contrabandista">
+      <circle
+         cx="0.5"
+         cy="0.5"
+         r="0.44"
+         stroke="#fff5d8"
+         stroke-width="0.06"
+         fill="#8d231a"
+         id="circle1" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text1">X</text>
+    </g>
+    <g
+       id="patrona">
+      <circle
+         cx="0.5"
+         cy="0.5"
+         r="0.44"
+         stroke="#fff5d8"
+         stroke-width="0.06"
+         fill="#8d231a"
+         id="circle2" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text2">J</text>
+    </g>
+    <g
+       id="remo">
+      <circle
+         cx="0.5"
+         cy="0.5"
+         r="0.44"
+         stroke="#fff5d8"
+         stroke-width="0.06"
+         fill="#654284"
+         id="circle3" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text3">R</text>
+    </g>
+    <rect
+       id="celda"
+       x="0.02"
+       y="0.02"
+       width="0.95999998"
+       height="0.95999998"
+       fill="#463121"
+       stroke="#fff5d8"
+       stroke-width="0.04" />
+    <g
+       id="cofre">
+      <use
+         xlink:href="#celda"
+         x="0"
+         y="0"
+         id="use3" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text4">C</text>
+    </g>
+    <g
+       id="mesa">
+      <use
+         xlink:href="#celda"
+         x="0"
+         y="0"
+         id="use4" />
+      <use
+         xlink:href="#celda"
+         x="1"
+         y="0"
+         id="use5" />
+      <text
+         x="1.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text5">M</text>
+    </g>
+    <g
+       id="barril">
+      <use
+         xlink:href="#celda"
+         x="0"
+         y="0"
+         id="use6" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text6">B</text>
+    </g>
+    <g
+       id="puerta">
+      <use
+         xlink:href="#celda"
+         x="0"
+         y="0"
+         id="use7" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text7">P</text>
+    </g>
+    <g
+       id="alarma">
+      <path
+         d="M 0.5,0.02 0.98,0.5 0.5,0.98 0.02,0.5 Z"
+         fill="#9a4810"
+         stroke="#ffe494"
+         stroke-width="0.06"
+         id="path7" />
+      <text
+         x="0.5"
+         y="0.72000003"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text8">!</text>
+    </g>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="fondo"
+     inkscape:label="01 Fondo">
+    <image
+       width="24"
+       height="17"
+       preserveAspectRatio="none"
+       xlink:href="02_Contrabandistas.png"
+       id="image8" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="lineas"
+     inkscape:label="02 Cuadrícula"
+     sodipodi:insensitive="true">
+    <path
+       stroke="#ffffff"
+       opacity="0.27"
+       stroke-width="0.021"
+       d="M 1,0 V 17 M 2,0 V 17 M 3,0 V 17 M 4,0 V 17 M 5,0 V 17 M 6,0 V 17 M 7,0 V 17 M 8,0 V 17 M 9,0 V 17 M 10,0 V 17 M 11,0 V 17 M 12,0 V 17 M 13,0 V 17 M 14,0 V 17 M 15,0 V 17 M 16,0 V 17 M 17,0 V 17 M 18,0 V 17 M 19,0 V 17 M 20,0 V 17 M 21,0 V 17 M 22,0 V 17 M 23,0 V 17 M 0,1 H 24 M 0,2 H 24 M 0,3 H 24 M 0,4 H 24 M 0,5 H 24 M 0,6 H 24 M 0,7 H 24 M 0,8 H 24 M 0,9 H 24 M 0,10 H 24 M 0,11 H 24 M 0,12 H 24 M 0,13 H 24 M 0,14 H 24 M 0,15 H 24 M 0,16 h 24"
+       id="path8" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="muros"
+     inkscape:label="03 Empalizada" />
+  <g
+     inkscape:groupmode="layer"
+     id="zonas"
+     inkscape:label="04 Localizaciones">
+    <text
+       x="6.3576274"
+       y="9.1401129"
+       font-family="Arial, sans-serif"
+       text-anchor="middle"
+       font-size="1.7px"
+       font-weight="bold"
+       stroke-linejoin="round"
+       stroke-width="0.21"
+       paint-order="stroke fill"
+       fill="#fff2bd"
+       stroke="#28170e"
+       id="text10">A</text>
+    <text
+       x="18.846155"
+       y="8.6795568"
+       font-family="Arial, sans-serif"
+       text-anchor="middle"
+       font-size="1.7px"
+       font-weight="bold"
+       stroke-linejoin="round"
+       stroke-width="0.21"
+       paint-order="stroke fill"
+       fill="#fff2bd"
+       stroke="#28170e"
+       id="text11">B</text>
+    <text
+       x="21.991184"
+       y="15.483878"
+       font-family="Arial, sans-serif"
+       text-anchor="middle"
+       font-size="1.7px"
+       font-weight="bold"
+       stroke-linejoin="round"
+       stroke-width="0.21"
+       paint-order="stroke fill"
+       fill="#fff2bd"
+       stroke="#28170e"
+       id="text12">C</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="muebles"
+     inkscape:label="05 Mobiliario">
+    <use
+       id="cofre-1"
+       inkscape:label="cofre 1"
+       xlink:href="#cofre"
+       x="5"
+       y="14"
+       transform="translate(4.964539,1.034279)" />
+    <use
+       id="cofre-2"
+       inkscape:label="cofre 2"
+       xlink:href="#cofre"
+       x="17"
+       y="9"
+       transform="translate(-3.9954802,-2.0361582)" />
+    <use
+       id="mesa-1"
+       inkscape:label="mesa 1"
+       xlink:href="#mesa"
+       x="15"
+       y="6" />
+    <use
+       id="barril-1"
+       inkscape:label="barril 1"
+       xlink:href="#barril"
+       x="6"
+       y="4"
+       transform="translate(-0.02955081,-0.02955079)" />
+    <use
+       id="barril-2"
+       inkscape:label="barril 2"
+       xlink:href="#barril"
+       x="1"
+       y="12"
+       transform="translate(-0.08865248,-6.9739952)" />
+    <use
+       id="barril-3"
+       inkscape:label="barril 3"
+       xlink:href="#barril"
+       x="2"
+       y="13"
+       transform="translate(-0.9751773,-0.05910165)" />
+    <use
+       id="puerta-1"
+       inkscape:label="puerta 1"
+       xlink:href="#puerta"
+       x="21"
+       y="13"
+       transform="translate(-1.5661939,0.14775414)" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="enemigos"
+     inkscape:label="06 Enemigos">
+    <use
+       id="contrabandista-1"
+       inkscape:label="contrabandista 1"
+       xlink:href="#contrabandista"
+       x="4"
+       y="4"
+       transform="translate(0.91607565)" />
+    <use
+       id="contrabandista-2"
+       inkscape:label="contrabandista 2"
+       xlink:href="#contrabandista"
+       x="8"
+       y="4"
+       transform="translate(-0.94562648)" />
+    <use
+       id="contrabandista-3"
+       inkscape:label="contrabandista 3"
+       xlink:href="#contrabandista"
+       x="2"
+       y="10"
+       transform="translate(0.94562648,2.0390071)" />
+    <use
+       id="contrabandista-4"
+       inkscape:label="contrabandista 4"
+       xlink:href="#contrabandista"
+       x="5"
+       y="11"
+       transform="translate(2.9255319)" />
+    <use
+       id="contrabandista-5"
+       inkscape:label="contrabandista 5"
+       xlink:href="#contrabandista"
+       x="15"
+       y="9"
+       transform="translate(0.99887006,-1.9593221)" />
+    <use
+       id="contrabandista-5-4"
+       inkscape:label="contrabandista 5"
+       xlink:href="#contrabandista"
+       x="15"
+       y="9"
+       transform="translate(-0.13742938,-3.9158193)" />
+    <use
+       id="contrabandista-6"
+       inkscape:label="contrabandista 6"
+       xlink:href="#contrabandista"
+       x="19"
+       y="6"
+       transform="translate(-4.0723164,0.99887006)" />
+    <use
+       id="patrona-1"
+       inkscape:label="patrona 1"
+       xlink:href="#patrona"
+       x="16"
+       y="5" />
+    <g
+       id="g16"
+       transform="translate(0.05500552)">
+      <g
+         id="g15">
+        <circle
+           cx="-16.460823"
+           cy="-15.505552"
+           r="0.44"
+           stroke="#fff5d8"
+           stroke-width="0.06"
+           fill="#8d231a"
+           id="circle14"
+           transform="scale(-1)" />
+      </g>
+      <text
+         x="16.463264"
+         y="15.73294"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text15"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:0.625px;font-family:Arial, sans-serif;-inkscape-font-specification:'Arial, sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#ffffff"><tspan
+           sodipodi:role="line"
+           id="tspan15"
+           x="16.463264"
+           y="15.73294">A</tspan></text>
+    </g>
+    <g
+       id="g16-1"
+       transform="translate(1.1170366,-0.01486744)">
+      <g
+         id="g15-4">
+        <circle
+           cx="-16.460823"
+           cy="-15.505552"
+           r="0.44"
+           stroke="#fff5d8"
+           stroke-width="0.06"
+           fill="#8d231a"
+           id="circle14-2"
+           transform="scale(-1)" />
+      </g>
+      <text
+         x="16.463264"
+         y="15.73294"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text15-3"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:0.625px;font-family:Arial, sans-serif;-inkscape-font-specification:'Arial, sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#ffffff"><tspan
+           sodipodi:role="line"
+           id="tspan15-22"
+           x="16.463264"
+           y="15.73294">A</tspan></text>
+    </g>
+    <g
+       id="g16-7"
+       transform="translate(5.1412687,-5.0201866)">
+      <g
+         id="g15-1">
+        <circle
+           cx="-16.460823"
+           cy="-15.505552"
+           r="0.44"
+           stroke="#fff5d8"
+           stroke-width="0.06"
+           fill="#8d231a"
+           id="circle14-1"
+           transform="scale(-1)" />
+      </g>
+      <text
+         x="16.463264"
+         y="15.73294"
+         font-family="Arial, sans-serif"
+         font-weight="bold"
+         font-size="0.625px"
+         text-anchor="middle"
+         fill="#ffffff"
+         id="text15-5"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:0.625px;font-family:Arial, sans-serif;-inkscape-font-specification:'Arial, sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#ffffff"><tspan
+           sodipodi:role="line"
+           id="tspan15-2"
+           x="16.463264"
+           y="15.73294">A</tspan></text>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="pnj"
+     inkscape:label="07 Personajes">
+    <use
+       id="remo-1"
+       inkscape:label="remo 1"
+       xlink:href="#remo"
+       x="21"
+       y="15"
+       transform="translate(-0.9751773,-0.02955083)" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="heroes"
+     inkscape:label="08 Héroes">
+    <text
+       x="6"
+       y="1.4770684"
+       font-family="Arial, sans-serif"
+       text-anchor="middle"
+       font-size="1.7px"
+       font-weight="bold"
+       stroke-linejoin="round"
+       stroke-width="0.21"
+       paint-order="stroke fill"
+       fill="#95ffe7"
+       stroke="#093735"
+       id="text14">H</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="trampas"
+     inkscape:label="09 Trampas">
+    <use
+       id="alarma-1"
+       inkscape:label="alarma 1"
+       xlink:href="#alarma"
+       x="12"
+       y="9" />
+  </g>
+</svg>
