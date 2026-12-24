@@ -59,6 +59,12 @@ app.use(
   express.static(path.join(__dirname, "spell-sheet"))
 );
 
+// Spell Sheet
+app.use(
+  "/barbanegra",
+  express.static(path.join(__dirname, "barbanegra"))
+);
+
 // Parse HTTP JSON bodies
 app.use(express.json());
 // Parse URL-encoded params
